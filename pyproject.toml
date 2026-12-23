@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snapundo"
+version = "0.1.0"
+description = "Ctrl+Z for AI coding agents: snapshot before, undo after (files, SQLite, Postgres/Supabase)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+snapundo = "snapundo:cli"
+
+[tool.setuptools]
+py-modules = ["snapundo", "snapundo_pg"]

@@ -1,0 +1,16 @@
+.snapundo/
+test_sandbox/
+.env
+.env.*
+*.db
+*.sqlite
+*.dump
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
